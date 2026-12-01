@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@release-it-plugins/workspaces": "^5.0.3",
-    "@types/node": "^22.19.20",
+    "@types/node": "^26.6.11",
     "auto-changelog": "^2.6.0",
     "concurrently": "^10.0.3",
     "oxfmt": "^0.53.0",
